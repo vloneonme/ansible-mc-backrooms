@@ -1,0 +1,19 @@
+---
+mc_user: minecraft
+mc_home: /opt/minecraft
+mc_memory_max: "6G"
+mc_memory_min: "2G"
+mc_port: 25565
+
+fabric_installer_version: "1.0.1"
+mc_version: "1.20.1"
+
+mod_slugs:
+  - dreamshift
+  - fabric-api
+  - architectury-api
+  - cloth-config
+  - immersiveportals
+
+mc_game_version: "1.20.1"
+mc_loader: "fabric"

@@ -1,0 +1,6 @@
+---
+- hosts: mc-host
+  become: true
+  roles:
+    - java
+    - minecraft
