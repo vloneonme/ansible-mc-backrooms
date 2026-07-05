@@ -1,5 +1,5 @@
 ---
-- hosts: mc-host
+- hosts: mc-backrooms-host
   become: true
   roles:
     - java
