@@ -1,0 +1,6 @@
+---
+- name: Перезапустить minecraft
+  ansible.builtin.systemd:
+    name: minecraft
+    state: restarted
+    daemon_reload: true

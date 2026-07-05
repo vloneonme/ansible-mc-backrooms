@@ -1,0 +1,6 @@
+---
+- name: Установить Java 17
+  ansible.builtin.apt:
+    name: openjdk-17-jre-headless
+    state: present
+    update_cache: true

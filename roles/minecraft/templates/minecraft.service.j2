@@ -1,0 +1,14 @@
+[Unit]
+Description=Minecraft Fabric Server (Dreamshift)
+After=network.target
+
+[Service]
+User={{ mc_user }}
+WorkingDirectory={{ mc_home }}
+ExecStart=/usr/bin/java -Xmx{{ mc_memory_max }} -Xms{{ mc_memory_min }} -jar fabric-server-launch.jar nogui
+Restart=on-failure
+RestartSec=10
+StandardInput=null
+
+[Install]
+WantedBy=multi-user.target
